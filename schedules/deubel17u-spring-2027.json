@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ba1b7f92-289b-4cc3-a8ff-c6537a595203",
+    "opponent_team": {
+      "name": "Cobras For a Cause"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-03T00:00:00.000Z",
+    "end_ts": "2027-06-07T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+    "cobras_team_key": "deubel17u",
+    "cobras_team_name": "17U Deubel"
+  },
+  {
+    "id": "5c3cb2f3-6ac5-45a5-97dd-e7f83f859bba",
+    "opponent_team": {
+      "name": "Primetime Carthage"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-10T00:00:00.000Z",
+    "end_ts": "2027-06-14T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+    "cobras_team_key": "deubel17u",
+    "cobras_team_name": "17U Deubel"
+  },
+  {
+    "id": "902fefac-9c1e-4f05-ac0e-6d68136c0a22",
+    "opponent_team": {
+      "name": "PG"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-17T00:00:00.000Z",
+    "end_ts": "2027-06-22T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+    "cobras_team_key": "deubel17u",
+    "cobras_team_name": "17U Deubel"
+  },
+  {
+    "id": "1e7984cd-f47a-4c5a-9133-e2caab041d4f",
+    "opponent_team": {
+      "name": "Ghost Town Games Dells"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-23T00:00:00.000Z",
+    "end_ts": "2027-06-28T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+    "cobras_team_key": "deubel17u",
+    "cobras_team_name": "17U Deubel"
+  },
+  {
+    "id": "8ac827e1-d566-4d4e-b14c-1b500b1229b1",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-08T00:00:00.000Z",
+    "end_ts": "2027-07-12T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+    "cobras_team_key": "deubel17u",
+    "cobras_team_name": "17U Deubel"
+  },
+  {
+    "id": "e4c03b0b-782f-4ebf-a00a-13bf7d7314ae",
+    "opponent_team": {
+      "name": "PBT Summer Championships"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-15T00:00:00.000Z",
+    "end_ts": "2027-07-20T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+    "cobras_team_key": "deubel17u",
+    "cobras_team_name": "17U Deubel"
+  },
+  {
+    "id": "f8f76b46-f51b-42f7-9323-0356f2cff51e",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-29T00:00:00.000Z",
+    "end_ts": "2027-08-03T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+    "cobras_team_key": "deubel17u",
+    "cobras_team_name": "17U Deubel"
+  }
+]

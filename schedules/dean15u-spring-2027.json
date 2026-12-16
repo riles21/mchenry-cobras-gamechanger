@@ -1,0 +1,114 @@
+[
+  {
+    "id": "fc0e881a-bea7-4857-b77b-4dec0d5ff44a",
+    "opponent_team": {
+      "name": "Cobras for a Cause"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-03T00:00:00.000Z",
+    "end_ts": "2027-06-07T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+    "cobras_team_key": "dean15u",
+    "cobras_team_name": "15U Dean"
+  },
+  {
+    "id": "b8411b32-3770-4534-9762-558fce9c6a9d",
+    "opponent_team": {
+      "name": "The Show Windy City"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-11T00:00:00.000Z",
+    "end_ts": "2027-06-14T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+    "cobras_team_key": "dean15u",
+    "cobras_team_name": "15U Dean"
+  },
+  {
+    "id": "1aad72d7-a6ca-4152-9287-d29c98a551e6",
+    "opponent_team": {
+      "name": "King of the Rock"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-17T00:00:00.000Z",
+    "end_ts": "2027-06-21T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+    "cobras_team_key": "dean15u",
+    "cobras_team_name": "15U Dean"
+  },
+  {
+    "id": "725af18d-2db3-4530-b75b-68a009d4bcc6",
+    "opponent_team": {
+      "name": "Primetime HS Wisconsin Nationals"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-24T00:00:00.000Z",
+    "end_ts": "2027-06-28T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+    "cobras_team_key": "dean15u",
+    "cobras_team_name": "15U Dean"
+  },
+  {
+    "id": "b341ad14-e5c8-4bf9-b843-6715c4aeb1dd",
+    "opponent_team": {
+      "name": "Primetime HS NIU Classic"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-08T00:00:00.000Z",
+    "end_ts": "2027-07-12T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+    "cobras_team_key": "dean15u",
+    "cobras_team_name": "15U Dean"
+  },
+  {
+    "id": "ebccb2d4-c0ad-4896-a84a-1f01f99375d2",
+    "opponent_team": {
+      "name": "Big Foot Battle"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-16T00:00:00.000Z",
+    "end_ts": "2027-07-19T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+    "cobras_team_key": "dean15u",
+    "cobras_team_name": "15U Dean"
+  },
+  {
+    "id": "84f85800-3cfc-4351-8144-09824a5cb306",
+    "opponent_team": {
+      "name": "Indy Circle City Cup"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-22T00:00:00.000Z",
+    "end_ts": "2027-07-26T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+    "cobras_team_key": "dean15u",
+    "cobras_team_name": "15U Dean"
+  }
+]

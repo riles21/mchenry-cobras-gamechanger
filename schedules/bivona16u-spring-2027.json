@@ -1,0 +1,53 @@
+[
+  {
+    "id": "cf29f546-8772-404b-872e-fac22ba0dc78",
+    "opponent_team": {
+      "name": "Cobras for a Cause"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-03T00:00:00.000Z",
+    "end_ts": "2027-06-07T00:00:00.000Z",
+    "timezone": null,
+    "home_away": "home",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "0RCgZGTIBrgh",
+    "cobras_team_key": "bivona16u",
+    "cobras_team_name": "16U Bivona"
+  },
+  {
+    "id": "472cc0db-cb82-4fdf-ab90-814189815e61",
+    "opponent_team": {
+      "name": "ISU Prospect Series"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-10T00:00:00.000Z",
+    "end_ts": "2027-06-14T00:00:00.000Z",
+    "timezone": null,
+    "home_away": "away",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "0RCgZGTIBrgh",
+    "cobras_team_key": "bivona16u",
+    "cobras_team_name": "16U Bivona"
+  },
+  {
+    "id": "6a7a2014-4fed-4559-96f1-1485370a5dc7",
+    "opponent_team": {
+      "name": "Pastime Notre Dame"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-15T00:00:00.000Z",
+    "end_ts": "2027-07-18T00:00:00.000Z",
+    "timezone": null,
+    "home_away": "away",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "0RCgZGTIBrgh",
+    "cobras_team_key": "bivona16u",
+    "cobras_team_name": "16U Bivona"
+  }
+]

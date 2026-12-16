@@ -1,0 +1,293 @@
+[
+  {
+    "id": "d8fbf402-43c9-475f-bdb1-c8929874bcac",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-15T00:00:00.000Z",
+    "end_ts": "2027-04-16T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "396351cd-b6f9-4afd-8449-144d1f1bfd0d",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-16T00:00:00.000Z",
+    "end_ts": "2027-04-17T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "3a317ada-11e4-408f-ae5f-fa79f6787e9e",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-17T00:00:00.000Z",
+    "end_ts": "2027-04-18T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "0d20cae8-a3bf-4228-8e37-6f53cdeb475a",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-18T00:00:00.000Z",
+    "end_ts": "2027-04-19T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "8fca33a0-8514-40b4-af58-2e454d5081c3",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-23T00:00:00.000Z",
+    "end_ts": "2027-04-24T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "06d0ecf9-4746-43b5-bd29-952fc5a7c1f7",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-24T00:00:00.000Z",
+    "end_ts": "2027-04-25T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "4bbb2db6-4e03-4317-b133-45477f7cda89",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-25T00:00:00.000Z",
+    "end_ts": "2027-04-26T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "7adec10d-540c-4c25-a431-496823f27399",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-05-15T00:00:00.000Z",
+    "end_ts": "2027-05-17T00:00:00.000Z",
+    "timezone": null,
+    "home_away": "away",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "3426dda4-e841-4811-86df-9838a8b4c3c7",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-05-28T00:00:00.000Z",
+    "end_ts": "2027-05-31T00:00:00.000Z",
+    "timezone": null,
+    "home_away": "away",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "28264a85-4646-4130-b26e-e82d228a2392",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-03T00:00:00.000Z",
+    "end_ts": "2027-06-04T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "52cb8986-8caf-4b49-967d-0ab1c96ade7c",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-04T00:00:00.000Z",
+    "end_ts": "2027-06-05T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "5f6896cc-2e74-44ab-960c-965683ddf08a",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-05T00:00:00.000Z",
+    "end_ts": "2027-06-06T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "edb167a1-d788-47aa-940d-f40f047e9a56",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-06T00:00:00.000Z",
+    "end_ts": "2027-06-07T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "777824fa-8476-46c8-a9b5-3cdf9f7b6a87",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-10T00:00:00.000Z",
+    "end_ts": "2027-06-11T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "ad0e92c5-93d9-470d-b481-f7d913c64097",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-11T00:00:00.000Z",
+    "end_ts": "2027-06-12T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "1e63dcc3-60f4-4c96-8f6d-59125d591f8b",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-12T00:00:00.000Z",
+    "end_ts": "2027-06-13T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "e6e2fd6e-b176-4d44-987a-3061176e7092",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-13T00:00:00.000Z",
+    "end_ts": "2027-06-14T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  },
+  {
+    "id": "8f6524da-aad2-4ea8-97a8-844c5eb564f6",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-25T00:00:00.000Z",
+    "end_ts": "2027-06-28T00:00:00.000Z",
+    "timezone": null,
+    "home_away": "away",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "5PjhueQreHIu",
+    "cobras_team_key": "thiemeyer13u",
+    "cobras_team_name": "13U Thiemeyer"
+  }
+]

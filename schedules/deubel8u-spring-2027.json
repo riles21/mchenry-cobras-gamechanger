@@ -1,0 +1,114 @@
+[
+  {
+    "id": "2c88b1c0-bc1d-4ecb-aa3f-99e1c45f6854",
+    "opponent_team": {
+      "name": "JR Memorial"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-15T00:00:00.000Z",
+    "end_ts": "2027-04-19T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+    "cobras_team_key": "deubel8u",
+    "cobras_team_name": "8U Deubel"
+  },
+  {
+    "id": "9d90a961-3366-4a4c-bbf7-b7f8fdcdd038",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-30T00:00:00.000Z",
+    "end_ts": "2027-05-03T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+    "cobras_team_key": "deubel8u",
+    "cobras_team_name": "8U Deubel"
+  },
+  {
+    "id": "c6166df7-c8e1-4a5f-bf47-14a89dc1e4fb",
+    "opponent_team": {
+      "name": "Wreck the diamond"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-05-20T00:00:00.000Z",
+    "end_ts": "2027-05-24T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+    "cobras_team_key": "deubel8u",
+    "cobras_team_name": "8U Deubel"
+  },
+  {
+    "id": "0beaa2f9-1e05-4eeb-a106-5ee8a93af167",
+    "opponent_team": {
+      "name": "CDBL Tournament"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-05-28T00:00:00.000Z",
+    "end_ts": "2027-05-31T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+    "cobras_team_key": "deubel8u",
+    "cobras_team_name": "8U Deubel"
+  },
+  {
+    "id": "b080f9da-6f35-4502-8548-4d88a0a3e440",
+    "opponent_team": {
+      "name": "Cobras for a cause"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-03T00:00:00.000Z",
+    "end_ts": "2027-06-07T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+    "cobras_team_key": "deubel8u",
+    "cobras_team_name": "8U Deubel"
+  },
+  {
+    "id": "bba82918-f53a-4735-bc63-5eb20d29725e",
+    "opponent_team": {
+      "name": ""
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-11T00:00:00.000Z",
+    "end_ts": "2027-06-14T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+    "cobras_team_key": "deubel8u",
+    "cobras_team_name": "8U Deubel"
+  },
+  {
+    "id": "16f8fdc9-a389-4efe-a439-47ea2d595b8c",
+    "opponent_team": {
+      "name": "Ghost Town Games"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-25T00:00:00.000Z",
+    "end_ts": "2027-06-28T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+    "cobras_team_key": "deubel8u",
+    "cobras_team_name": "8U Deubel"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "f0686d7b-09f2-4d74-b725-2ab197ffe8e7",
+    "opponent_team": {
+      "name": "Cobras JR Memorial Tournament"
+    },
+    "is_full_day": false,
+    "start_ts": "2027-04-16T00:00:00.000Z",
+    "end_ts": "2027-04-16T01:00:00.000Z",
+    "timezone": "America/Chicago",
+    "home_away": "home",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "sJ8VQ6fHkJAt",
+    "cobras_team_key": "decicco10u",
+    "cobras_team_name": "10U DeCicco"
+  },
+  {
+    "id": "69045d23-7dfa-46d5-b21a-f3c9a4abc0d3",
+    "opponent_team": {
+      "name": "Field of Dreams"
+    },
+    "is_full_day": false,
+    "start_ts": "2027-05-21T18:00:00.000Z",
+    "end_ts": "2027-05-21T19:00:00.000Z",
+    "timezone": "America/Chicago",
+    "home_away": "away",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "sJ8VQ6fHkJAt",
+    "cobras_team_key": "decicco10u",
+    "cobras_team_name": "10U DeCicco"
+  },
+  {
+    "id": "d4172cf7-0465-4c48-a4f8-707d1099b44a",
+    "opponent_team": {
+      "name": "Cobras for a Cause"
+    },
+    "is_full_day": false,
+    "start_ts": "2027-06-04T18:00:00.000Z",
+    "end_ts": "2027-06-04T19:00:00.000Z",
+    "timezone": "America/Chicago",
+    "home_away": "home",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "sJ8VQ6fHkJAt",
+    "cobras_team_key": "decicco10u",
+    "cobras_team_name": "10U DeCicco"
+  }
+]

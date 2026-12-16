@@ -1,0 +1,418 @@
+[
+  {
+    "id": "40c117be-9cf0-41c4-b6e8-d4ad62ebfad4",
+    "opponent_team": {
+      "name": "March Mayhem"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-03-20T00:00:00.000Z",
+    "end_ts": "2027-03-21T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "9f443b29-cf2a-4dcd-bc5b-72fa4390545c",
+    "opponent_team": {
+      "name": "March Mayhem"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-03-20T00:00:00.000Z",
+    "end_ts": "2027-03-21T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "a0d81a07-767d-40ca-8845-4e2039d0bc98",
+    "opponent_team": {
+      "name": "March Mayhem"
+    },
+    "is_full_day": false,
+    "start_ts": "2027-03-21T13:00:00.000Z",
+    "end_ts": "2027-03-21T14:00:00.000Z",
+    "timezone": "America/Chicago",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "f7dc0830-e2e5-4952-8a6d-8c441a6d73ae",
+    "opponent_team": {
+      "name": "Jr Memorial "
+    },
+    "is_full_day": false,
+    "start_ts": "2027-04-15T22:00:00.000Z",
+    "end_ts": "2027-04-15T23:00:00.000Z",
+    "timezone": "America/Chicago",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "a47971e5-52c2-4db1-92d1-d3da38581e4c",
+    "opponent_team": {
+      "name": "Jr Memorial "
+    },
+    "is_full_day": false,
+    "start_ts": "2027-04-16T22:00:00.000Z",
+    "end_ts": "2027-04-16T23:00:00.000Z",
+    "timezone": "America/Chicago",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "f3f56aba-0a39-43b9-98e0-f63373c96a41",
+    "opponent_team": {
+      "name": "Jr Memorial "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-17T00:00:00.000Z",
+    "end_ts": "2027-04-18T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "644bc0b4-0400-4a0d-b695-7646c59ab679",
+    "opponent_team": {
+      "name": "Jr Memorial "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-18T00:00:00.000Z",
+    "end_ts": "2027-04-19T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "529ea662-691d-4b35-8daa-cb187e30eee9",
+    "opponent_team": {
+      "name": "Jr Memorial "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-18T00:00:00.000Z",
+    "end_ts": "2027-04-19T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "f97d7b70-1387-40e0-8331-271a18bba66b",
+    "opponent_team": {
+      "name": "Scheels Spring Championship "
+    },
+    "is_full_day": false,
+    "start_ts": "2027-04-23T21:00:00.000Z",
+    "end_ts": "2027-04-23T22:00:00.000Z",
+    "timezone": "America/Chicago",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "4b887145-210f-4690-bb23-b2213371e1b8",
+    "opponent_team": {
+      "name": "Scheels Spring Championship "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-24T00:00:00.000Z",
+    "end_ts": "2027-04-25T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "20529e49-04bf-45dd-a2e1-5f8b26d6d6ae",
+    "opponent_team": {
+      "name": "Scheels Spring Championship "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-04-25T00:00:00.000Z",
+    "end_ts": "2027-04-26T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "2dcbf849-1398-43fe-9658-3b91cf2ef586",
+    "opponent_team": {
+      "name": "Cream City Classic "
+    },
+    "is_full_day": false,
+    "start_ts": "2027-05-07T22:00:00.000Z",
+    "end_ts": "2027-05-07T23:00:00.000Z",
+    "timezone": "America/Chicago",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "88807bff-84a8-454d-8afe-5a31d34173ff",
+    "opponent_team": {
+      "name": "Cream City Classic "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-05-08T00:00:00.000Z",
+    "end_ts": "2027-05-09T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "ad32d3cc-fcae-4253-b55a-fc70e249ab14",
+    "opponent_team": {
+      "name": "Cream City Classic "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-05-09T00:00:00.000Z",
+    "end_ts": "2027-05-10T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "4e149f8d-6313-4533-9a58-db997979ead9",
+    "opponent_team": {
+      "name": "Cream City Classic "
+    },
+    "is_full_day": false,
+    "start_ts": "2027-05-09T12:00:00.000Z",
+    "end_ts": "2027-05-09T13:00:00.000Z",
+    "timezone": "America/Chicago",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "afd4dbf0-b3b6-4e1e-a775-7ac4404203ea",
+    "opponent_team": {
+      "name": "Cobras For A Cause "
+    },
+    "is_full_day": false,
+    "start_ts": "2027-06-04T22:00:00.000Z",
+    "end_ts": "2027-06-04T23:00:00.000Z",
+    "timezone": "America/Chicago",
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "21d3c54c-448e-46b9-b9c5-d1fdeca36183",
+    "opponent_team": {
+      "name": "Cobras For A Cause "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-05T00:00:00.000Z",
+    "end_ts": "2027-06-06T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "f329edfb-9d4f-425e-aa02-03a2e2369164",
+    "opponent_team": {
+      "name": "Cobras For A Cause "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-06T00:00:00.000Z",
+    "end_ts": "2027-06-07T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "392cccf1-2250-43e7-95c0-ac6a143f132f",
+    "opponent_team": {
+      "name": "Smoky Mountain Grand Championship"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-17T00:00:00.000Z",
+    "end_ts": "2027-06-18T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "28e54ee6-fc6e-4299-8e77-0e3271f7b11e",
+    "opponent_team": {
+      "name": "Smoky Mountain Grand Championship"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-18T00:00:00.000Z",
+    "end_ts": "2027-06-19T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "4cd4e775-5072-4263-b7d9-310648bb9ee8",
+    "opponent_team": {
+      "name": "Smoky Mountain Grand Championship"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-19T00:00:00.000Z",
+    "end_ts": "2027-06-20T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "9bd8422a-dab1-4d54-b72b-670674053453",
+    "opponent_team": {
+      "name": "Smoky Mountain Grand Championship"
+    },
+    "is_full_day": true,
+    "start_ts": "2027-06-20T00:00:00.000Z",
+    "end_ts": "2027-06-21T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "7466a2a8-324d-4407-bd9b-68e04898b985",
+    "opponent_team": {
+      "name": "PBT World Series "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-01T00:00:00.000Z",
+    "end_ts": "2027-07-02T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "e68e57dc-9f4c-49c3-9c29-c44df01a1c97",
+    "opponent_team": {
+      "name": "PBT World Series "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-02T00:00:00.000Z",
+    "end_ts": "2027-07-03T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "ea535fce-5e7e-4b42-aff5-5443fc2c59d2",
+    "opponent_team": {
+      "name": "PBT World Series "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-03T00:00:00.000Z",
+    "end_ts": "2027-07-04T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  },
+  {
+    "id": "4bd07900-742e-4a78-b4b3-6a7b833e272c",
+    "opponent_team": {
+      "name": "PBT World Series "
+    },
+    "is_full_day": true,
+    "start_ts": "2027-07-04T00:00:00.000Z",
+    "end_ts": "2027-07-05T00:00:00.000Z",
+    "timezone": null,
+    "has_videos_available": false,
+    "has_live_stream": false,
+    "cobras_gamechanger_season": "Spring 2027",
+    "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+    "cobras_team_key": "lennon11u",
+    "cobras_team_name": "11U Lennon"
+  }
+]
