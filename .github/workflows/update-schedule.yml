@@ -277,17 +277,24 @@ jobs:
               console.log(
                 `Skipping inactive team: ${key}`
               );
-              return [];
+              return {
+                calendarEvents: [],
+                upcomingGames: []
+              };
             }
 
             if (!team.gameChangerTeams) {
               console.log(
                 `${team.name}: no GameChanger seasons configured`
               );
-              return [];
+              return {
+                calendarEvents: [],
+                upcomingGames: []
+              };
             }
 
             const events = [];
+            const upcomingGames = [];
 
             for (const season of activeSeasons) {
               const gameChangerTeamId =
@@ -400,6 +407,12 @@ jobs:
               }
 
               for (const game of games) {
+                upcomingGames.push({
+                  teamKey: key,
+                  teamName: team.name,
+                  game
+                });
+
                 game.cobras_gamechanger_season =
                   season;
 
@@ -1113,7 +1126,14 @@ jobs:
               `Sports Connect Cobras practices imported: ${events.length}`
             );
 
-            return events;
+            console.log(
+              `${team.name}: ${upcomingGames.length} homepage games added`
+            );
+
+            return {
+              calendarEvents: events,
+              upcomingGames
+            };
           }
           /*
            * ========================================
@@ -1123,6 +1143,7 @@ jobs:
 
           async function main() {
             const allCalendarEvents = [];
+            const allUpcomingGames = [];
 
             /*
              * GAMECHANGER
@@ -1133,14 +1154,18 @@ jobs:
               of Object.entries(teams)
             ) {
               try {
-                const events =
+                const teamResult =
                   await processTeam(
                     key,
                     team
                   );
 
                 allCalendarEvents.push(
-                  ...events
+                  ...teamResult.calendarEvents
+                );
+
+                allUpcomingGames.push(
+                  ...teamResult.upcomingGames
                 );
               } catch (error) {
                 console.error(
@@ -1155,8 +1180,20 @@ jobs:
              * COBRAS ORGANIZATION EVENTS
              */
 
+            const normalizedOrganizationEvents =
+              organizationEvents.map(event => ({
+                ...event,
+                type: "organization",
+                start: event.start || event.startDate,
+                end:
+                  event.end ||
+                  event.endDate ||
+                  event.start ||
+                  event.startDate
+              }));
+
             allCalendarEvents.push(
-              ...organizationEvents
+              ...normalizedOrganizationEvents
             );
 
             /*
@@ -1235,6 +1272,29 @@ jobs:
               (a, b) =>
                 new Date(a.start) -
                 new Date(b.start)
+            );
+
+            /*
+             * CREATE HOMEPAGE UPCOMING GAMES FEED
+             */
+
+            allUpcomingGames.sort(
+              (a, b) =>
+                new Date(a.game.start_ts) -
+                new Date(b.game.start_ts)
+            );
+
+            fs.writeFileSync(
+              "upcoming-games.json",
+              JSON.stringify(
+                allUpcomingGames,
+                null,
+                2
+              ) + "\n"
+            );
+
+            console.log(
+              `Created upcoming-games.json with ${allUpcomingGames.length} games`
             );
 
             /*
@@ -1351,7 +1411,11 @@ jobs:
           echo "=== Calendar feed ==="
           ls -lah calendar-events.json || true
 
-      - name: Save schedules, logos, and calendar
+          echo ""
+          echo "=== Homepage upcoming games feed ==="
+          ls -lah upcoming-games.json || true
+
+      - name: Save schedules, logos, calendar, and homepage games
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -1359,7 +1423,8 @@ jobs:
           git add \
             schedules \
             logos/cache \
-            calendar-events.json
+            calendar-events.json \
+            upcoming-games.json
 
           if git diff --cached --quiet; then
             echo "No changes to save."
