@@ -508,7 +508,14 @@ jobs:
               `${team.name}: ${events.length} calendar games added`
             );
 
-            return events;
+            console.log(
+              `${team.name}: ${upcomingGames.length} homepage games added`
+            );
+
+            return {
+              calendarEvents: events,
+              upcomingGames
+            };
           }
 
           /*
@@ -1126,14 +1133,7 @@ jobs:
               `Sports Connect Cobras practices imported: ${events.length}`
             );
 
-            console.log(
-              `${team.name}: ${upcomingGames.length} homepage games added`
-            );
-
-            return {
-              calendarEvents: events,
-              upcomingGames
-            };
+            return events;
           }
           /*
            * ========================================
