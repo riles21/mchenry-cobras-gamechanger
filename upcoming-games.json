@@ -1,1752 +1,2151 @@
 [
   {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
     "game": {
-      "id": "f841b34f-56be-43d8-ab63-6adaf268f159",
+      "id": "40c117be-9cf0-41c4-b6e8-d4ad62ebfad4",
       "opponent_team": {
-        "name": "Eagles Elite 14U",
-        "avatar_url": "logos/cache/1995674c58e4c05a.jpg"
+        "name": "March Mayhem"
       },
-      "is_full_day": false,
-      "start_ts": "2026-08-28T00:15:00.000Z",
-      "end_ts": "2026-08-28T02:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-03-20T00:00:00.000Z",
+      "end_ts": "2027-03-21T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
-    }
-  },
-  {
-    "teamKey": "baillargeon13u",
-    "teamName": "13U Baillargeon",
-    "season": "Fall 2026",
-    "game": {
-      "id": "c18c2512-3a67-4dd5-b2f0-0fe4f529e06c",
-      "opponent_team": {
-        "name": "Cougars White 13U"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-08-28T22:30:00.000Z",
-      "end_ts": "2026-08-29T00:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kTpmcwbSxdDR"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "83f3a129-7360-40e4-9a05-b4393b986b93",
-      "opponent_team": {
-        "name": "Lake Villa Eagles 10U-Kalina",
-        "avatar_url": "logos/cache/313bd3cf19eb3eff.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-08-28T22:30:00.000Z",
-      "end_ts": "2026-08-29T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "5cefc8d2-a7ea-4519-a026-3af86ddf42a1",
-      "opponent_team": {
-        "name": "Broncos Red 9U",
-        "avatar_url": "logos/cache/94bf65e797886a5b.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-08-28T22:30:00.000Z",
-      "end_ts": "2026-08-29T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": true,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "meraz12u",
-    "teamName": "12U Meraz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "07fea401-9542-4620-933a-8162e92592dd",
-      "opponent_team": {
-        "name": "Top Tier MC 12u Brunschon",
-        "avatar_url": "logos/cache/e895156ee2d6704f.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-08-29T00:30:00.000Z",
-      "end_ts": "2026-08-29T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "BmhjNVz0W5gR"
-    }
-  },
-  {
-    "teamKey": "meraz12u",
-    "teamName": "12U Meraz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "18dbb7f2-0cda-4f18-8d3f-6b8adca961d5",
-      "opponent_team": {
-        "name": "Mundelein Mustangs Red 12U"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-08-29T22:00:00.000Z",
-      "end_ts": "2026-08-30T00:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "BmhjNVz0W5gR"
-    }
-  },
-  {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
-    "game": {
-      "id": "83c18318-19fb-45a6-8286-32937e270604",
-      "opponent_team": {
-        "name": "SBA Raiders 10U",
-        "avatar_url": "logos/cache/bd48d8f497d53361.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-08-30T16:00:00.000Z",
-      "end_ts": "2026-08-30T17:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
-    }
-  },
-  {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
-    "game": {
-      "id": "08611e4c-75c6-471b-915d-477272bdff91",
-      "opponent_team": {
-        "name": "Lake Villa Eagles 14U-Adams",
-        "avatar_url": "logos/cache/f8fa8e75623b9777.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-08-31T22:15:00.000Z",
-      "end_ts": "2026-09-01T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "46997580-1fae-4bc2-bcf2-478ccb73648a",
-      "opponent_team": {
-        "name": "Grayslake Coyotes 12U",
-        "avatar_url": "logos/cache/eed41e325771b7bb.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-01T23:30:00.000Z",
-      "end_ts": "2026-09-02T01:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "7aa33488-6d97-4cfb-a058-935a6d2ac6f4",
-      "opponent_team": {
-        "name": "SBA 9U Graf",
-        "avatar_url": "logos/cache/3800b3d8b83a7987.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-02T22:30:00.000Z",
-      "end_ts": "2026-09-03T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
-    "game": {
-      "id": "b4b23b4b-4c6b-4945-a2b2-4f7c749fdaa5",
-      "opponent_team": {
-        "name": "Grayslake Coyotes 10U",
-        "avatar_url": "logos/cache/34a037169ee1c6af.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-03T00:00:00.000Z",
-      "end_ts": "2026-09-03T01:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
-    }
-  },
-  {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
-    "game": {
-      "id": "b4edf409-d335-40c0-9727-a7f4b72183fb",
-      "opponent_team": {
-        "name": "Cary Trojans 10U"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-04T22:30:00.000Z",
-      "end_ts": "2026-09-05T00:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
     "teamKey": "lennon11u",
     "teamName": "11U Lennon",
-    "season": "Fall 2026",
     "game": {
-      "id": "a598bab4-4f7f-436a-82af-a9ee1c0f31c4",
+      "id": "9f443b29-cf2a-4dcd-bc5b-72fa4390545c",
       "opponent_team": {
-        "name": "SBA Raiders Woods 11U",
-        "avatar_url": "logos/cache/07b6b0f5c604b3bb.jpg"
+        "name": "March Mayhem"
       },
-      "is_full_day": false,
-      "start_ts": "2026-09-04T22:30:00.000Z",
-      "end_ts": "2026-09-05T00:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-03-20T00:00:00.000Z",
+      "end_ts": "2027-03-21T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kzFVJtSX9Brn"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
     "game": {
-      "id": "ce2e7fc3-c071-410c-a2fb-8f5af371c291",
+      "id": "a0d81a07-767d-40ca-8845-4e2039d0bc98",
       "opponent_team": {
-        "name": "Top Tier West Freed"
+        "name": "March Mayhem"
       },
       "is_full_day": false,
-      "start_ts": "2026-09-04T22:30:00.000Z",
-      "end_ts": "2026-09-05T00:15:00.000Z",
+      "start_ts": "2027-03-21T13:00:00.000Z",
+      "end_ts": "2027-03-21T14:00:00.000Z",
       "timezone": "America/Chicago",
-      "home_away": "away",
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
     "teamKey": "baillargeon13u",
     "teamName": "13U Baillargeon",
-    "season": "Fall 2026",
     "game": {
-      "id": "5b127abf-997e-43d1-a8b0-68b7cde64e3f",
+      "id": "19684d84-81e4-4baa-81a6-d09deeaa7549",
       "opponent_team": {
-        "name": "Lake Villa Eagles 13U"
+        "name": "Screaming Eagle Classic"
       },
-      "is_full_day": false,
-      "start_ts": "2026-09-05T00:15:00.000Z",
-      "end_ts": "2026-09-05T02:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
+      "is_full_day": true,
+      "start_ts": "2027-04-09T00:00:00.000Z",
+      "end_ts": "2027-04-10T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kTpmcwbSxdDR"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
     }
   },
   {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
     "game": {
-      "id": "4799af12-76fe-429f-890c-cafc4d653264",
+      "id": "2c474b16-81a9-49e6-94ed-865aa8bd4211",
       "opponent_team": {
-        "name": "GRB RAYS ILLINOIS - BURKE 10U"
+        "name": "Screaming Eagle Classic"
       },
-      "is_full_day": false,
-      "start_ts": "2026-09-05T00:30:00.000Z",
-      "end_ts": "2026-09-05T02:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-04-10T00:00:00.000Z",
+      "end_ts": "2027-04-11T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
     }
   },
   {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
     "game": {
-      "id": "e14d1e53-a7fb-4afc-8b4b-aeacda75b593",
+      "id": "66d81757-ba8b-49f1-a29a-a335a180adfc",
       "opponent_team": {
-        "name": "Sparks North 12U- Lozano",
-        "avatar_url": "logos/cache/42c4bb092a551356.jpg"
+        "name": "Screaming Eagle Classic"
       },
-      "is_full_day": false,
-      "start_ts": "2026-09-05T00:30:00.000Z",
-      "end_ts": "2026-09-05T02:15:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-04-11T00:00:00.000Z",
+      "end_ts": "2027-04-12T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
-    "game": {
-      "id": "9e0d1ee8-b25f-4072-9d03-5c15e1d177b0",
-      "opponent_team": {
-        "name": "Ironman- Nisenson 10U"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-06T17:00:00.000Z",
-      "end_ts": "2026-09-06T19:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "b52e132b-e40a-462e-9352-4802bcc78e8d",
-      "opponent_team": {
-        "name": "Cary"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-09T22:30:00.000Z",
-      "end_ts": "2026-09-10T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "e3a4fdb2-d52e-45cc-b7c3-76880ff200a0",
-      "opponent_team": {
-        "name": "GRB Rays Illinois - Moore 12U",
-        "avatar_url": "logos/cache/96bde050f6cbf792.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-10T00:30:00.000Z",
-      "end_ts": "2026-09-10T02:15:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
     }
   },
   {
     "teamKey": "deubel8u",
     "teamName": "8U Deubel",
-    "season": "Fall 2026",
     "game": {
-      "id": "fb9e299b-2315-40e8-8ff6-4bfa20ebdc39",
+      "id": "2c88b1c0-bc1d-4ecb-aa3f-99e1c45f6854",
       "opponent_team": {
-        "name": "Arlington Cardinals"
+        "name": "JR Memorial"
       },
-      "is_full_day": false,
-      "start_ts": "2026-09-10T22:30:00.000Z",
-      "end_ts": "2026-09-11T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
+      "is_full_day": true,
+      "start_ts": "2027-04-15T00:00:00.000Z",
+      "end_ts": "2027-04-19T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "NJRBPnj0Dhk6"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+      "cobras_team_key": "deubel8u",
+      "cobras_team_name": "8U Deubel"
     }
   },
   {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
     "game": {
-      "id": "1121e758-761a-474c-8804-73471c97e5ec",
+      "id": "3b300be3-b3a5-4ccf-83c1-1dabeda5d861",
       "opponent_team": {
-        "name": "GRB illinois 14U"
+        "name": "Cobras JR Memorial"
       },
-      "is_full_day": false,
-      "start_ts": "2026-09-11T00:00:00.000Z",
-      "end_ts": "2026-09-11T02:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-04-15T00:00:00.000Z",
+      "end_ts": "2027-04-16T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "23a9f115-61f8-4659-bf9b-c18d12a522e9",
-      "opponent_team": {
-        "name": "SBA Raiders Duff 9U",
-        "avatar_url": "logos/cache/f20f04ed313bf075.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-11T22:30:00.000Z",
-      "end_ts": "2026-09-12T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "fb019a0f-aba5-4207-9b62-1b7a2c988509",
-      "opponent_team": {
-        "name": "Arlington Cardinals 10U Red 10U"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-12T00:30:00.000Z",
-      "end_ts": "2026-09-12T02:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
-    }
-  },
-  {
-    "teamKey": "meraz12u",
-    "teamName": "12U Meraz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "db7a1b26-9e77-4536-ad22-46e14e5dfa1b",
-      "opponent_team": {
-        "name": "Elite NW 12U Milazzo",
-        "avatar_url": "logos/cache/3ad149bda8ac7938.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-12T00:30:00.000Z",
-      "end_ts": "2026-09-12T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "BmhjNVz0W5gR"
-    }
-  },
-  {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
-    "game": {
-      "id": "ba903b67-c281-4478-9044-5affd5b3dbd9",
-      "opponent_team": {
-        "name": "Grayslake Sliders 10U",
-        "avatar_url": "logos/cache/ba5dbe3ac18d9f6c.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-13T15:00:00.000Z",
-      "end_ts": "2026-09-13T17:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "553fa9fd-eaf8-47c4-a8d0-cdd558896fe1",
-      "opponent_team": {
-        "name": "Cougars White 10u",
-        "avatar_url": "logos/cache/590471acc0dc8ef2.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-15T22:30:00.000Z",
-      "end_ts": "2026-09-16T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
-    }
-  },
-  {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
-    "game": {
-      "id": "ddf54119-c5fa-43f3-84b8-e0a46611c07a",
-      "opponent_team": {
-        "name": "sba raiders 14u"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-16T00:00:00.000Z",
-      "end_ts": "2026-09-16T02:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "f30a2ae3-e039-4ed3-8687-65c7ed97944d",
-      "opponent_team": {
-        "name": "Elite NW 12U Milazzo",
-        "avatar_url": "logos/cache/346296e6a83f4cc3.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-17T00:30:00.000Z",
-      "end_ts": "2026-09-17T02:15:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
-    "game": {
-      "id": "33ded3b9-783e-4c07-beec-70a75fda30de",
-      "opponent_team": {
-        "name": "GRB illinois 14U"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-18T00:00:00.000Z",
-      "end_ts": "2026-09-18T02:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
     }
   },
   {
     "teamKey": "thiemeyer13u",
     "teamName": "13U Thiemeyer",
-    "season": "Fall 2026",
     "game": {
-      "id": "f2a96aff-c718-4939-9267-e3cf8f9e948d",
+      "id": "d8fbf402-43c9-475f-bdb1-c8929874bcac",
       "opponent_team": {
         "name": ""
       },
-      "is_full_day": false,
-      "start_ts": "2026-09-18T22:00:00.000Z",
-      "end_ts": "2026-09-19T00:00:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "away",
+      "is_full_day": true,
+      "start_ts": "2027-04-15T00:00:00.000Z",
+      "end_ts": "2027-04-16T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5OzlwlXAAYDd"
-    }
-  },
-  {
-    "teamKey": "baillargeon13u",
-    "teamName": "13U Baillargeon",
-    "season": "Fall 2026",
-    "game": {
-      "id": "fe880c8c-78dc-478e-bc60-1895b491c61c",
-      "opponent_team": {
-        "name": "Top Tier Mc 13u Brunschon",
-        "avatar_url": "logos/cache/3ecb6d94e614ff90.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-18T22:30:00.000Z",
-      "end_ts": "2026-09-19T00:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kTpmcwbSxdDR"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
     }
   },
   {
     "teamKey": "lennon11u",
     "teamName": "11U Lennon",
-    "season": "Fall 2026",
     "game": {
-      "id": "aeabd766-ff62-4696-9a04-7ed92d9d6fc2",
+      "id": "f7dc0830-e2e5-4952-8a6d-8c441a6d73ae",
       "opponent_team": {
-        "name": "Lake Villa Eagles 11U"
+        "name": "Jr Memorial "
       },
       "is_full_day": false,
-      "start_ts": "2026-09-18T22:30:00.000Z",
-      "end_ts": "2026-09-19T00:30:00.000Z",
+      "start_ts": "2027-04-15T22:00:00.000Z",
+      "end_ts": "2027-04-15T23:00:00.000Z",
       "timezone": "America/Chicago",
-      "home_away": "home",
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kzFVJtSX9Brn"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "437f090e-d748-4588-8e84-b57190465519",
-      "opponent_team": {
-        "name": "Grayslake Sliders 9U",
-        "avatar_url": "logos/cache/58ae10d03f19babd.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-18T22:30:00.000Z",
-      "end_ts": "2026-09-19T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "bozer11u",
-    "teamName": "11U Bozer",
-    "season": "Fall 2026",
-    "game": {
-      "id": "a82a8d53-deb2-4999-967f-0abd1a4a0858",
-      "opponent_team": {
-        "name": "Lake Zurich"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-18T23:00:00.000Z",
-      "end_ts": "2026-09-19T00:45:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jo418sCgCDyw"
-    }
-  },
-  {
-    "teamKey": "deubel8u",
-    "teamName": "8U Deubel",
-    "season": "Fall 2026",
-    "game": {
-      "id": "7f7155e3-7615-4df3-8f76-d076226b3814",
-      "opponent_team": {
-        "name": "Signature Stars 8U",
-        "avatar_url": "logos/cache/9ba0141d5101707c.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-18T23:30:00.000Z",
-      "end_ts": "2026-09-19T01:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "NJRBPnj0Dhk6"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "2ec5e07a-99f9-4e9e-99d5-64d3f35e0e53",
-      "opponent_team": {
-        "name": "Grayslake Coyotes 10U",
-        "avatar_url": "logos/cache/3ccb66be1adad19a.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-19T00:30:00.000Z",
-      "end_ts": "2026-09-19T02:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "0ed8e914-1dab-4940-a045-7ed16a7972d5",
-      "opponent_team": {
-        "name": "Arlington Cardinals - 12U White (FALL)"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-19T00:30:00.000Z",
-      "end_ts": "2026-09-19T02:15:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "meraz12u",
-    "teamName": "12U Meraz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "44ac610f-e442-401e-8837-f41476558b9f",
-      "opponent_team": {
-        "name": "Arlington Cardinals 12U Grey"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-19T00:30:00.000Z",
-      "end_ts": "2026-09-19T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "BmhjNVz0W5gR"
-    }
-  },
-  {
-    "teamKey": "thiemeyer13u",
-    "teamName": "13U Thiemeyer",
-    "season": "Fall 2026",
-    "game": {
-      "id": "289978e3-3978-45ca-b9dc-66135ce48eeb",
-      "opponent_team": {
-        "name": "Cary Trojans 13U Navy"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-19T00:30:00.000Z",
-      "end_ts": "2026-09-19T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5OzlwlXAAYDd"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "abef9ce1-dfd9-49ed-8f2b-1ceeaf7259b1",
-      "opponent_team": {
-        "name": "Elite NW 12U Milazzo",
-        "avatar_url": "logos/cache/346296e6a83f4cc3.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-19T22:00:00.000Z",
-      "end_ts": "2026-09-19T23:45:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "9d20219d-0c09-4496-afea-f47e77eb204c",
-      "opponent_team": {
-        "name": "Elite NW 12U Clouse",
-        "avatar_url": "logos/cache/638fb1240cff5b01.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-20T00:00:00.000Z",
-      "end_ts": "2026-09-20T01:45:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "8535acef-19bd-48ee-9723-2d46ac60d5e7",
-      "opponent_team": {
-        "name": "Signature Stars 9U",
-        "avatar_url": "logos/cache/a5fd0ff2f15cc39b.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-20T14:00:00.000Z",
-      "end_ts": "2026-09-20T15:45:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "bozer11u",
-    "teamName": "11U Bozer",
-    "season": "Fall 2026",
-    "game": {
-      "id": "0e5840fd-2635-42aa-9754-d5060cb92876",
-      "opponent_team": {
-        "name": "Genoa City"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-20T15:00:00.000Z",
-      "end_ts": "2026-09-20T16:45:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jo418sCgCDyw"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
     "teamKey": "decicco10u",
     "teamName": "10U DeCicco",
-    "season": "Fall 2026",
     "game": {
-      "id": "89712481-4e53-47dd-bbf0-5904c79f2f1d",
+      "id": "f0686d7b-09f2-4d74-b725-2ab197ffe8e7",
       "opponent_team": {
-        "name": "Elite NW 10U Wintersdorf",
-        "avatar_url": "logos/cache/f0c350174ecf02ae.jpg"
+        "name": "Cobras JR Memorial Tournament"
       },
       "is_full_day": false,
-      "start_ts": "2026-09-20T19:00:00.000Z",
-      "end_ts": "2026-09-20T21:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
-    }
-  },
-  {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
-    "game": {
-      "id": "83f634ae-41a4-4442-9603-94cb58b54816",
-      "opponent_team": {
-        "name": "Lake County Stars (Nazario) 14U",
-        "avatar_url": "logos/cache/e9c4df91176d9d9a.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-21T22:15:00.000Z",
-      "end_ts": "2026-09-22T00:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
-    }
-  },
-  {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
-    "game": {
-      "id": "c0bf0ce0-0f46-4087-8d32-bdefd63feb07",
-      "opponent_team": {
-        "name": "Elite Rodriguez 14U"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-23T00:00:00.000Z",
-      "end_ts": "2026-09-23T02:00:00.000Z",
+      "start_ts": "2027-04-16T00:00:00.000Z",
+      "end_ts": "2027-04-16T01:00:00.000Z",
       "timezone": "America/Chicago",
       "home_away": "home",
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
-    }
-  },
-  {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
-    "game": {
-      "id": "eceb4335-36c3-4b63-a277-b64f824ad009",
-      "opponent_team": {
-        "name": "Elite NW 10U Wintersdorf",
-        "avatar_url": "logos/cache/f0c350174ecf02ae.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-23T22:30:00.000Z",
-      "end_ts": "2026-09-24T00:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "634fee1c-9d0a-4fe8-88cb-e1ab973423c1",
-      "opponent_team": {
-        "name": "GRB Rays Illinois - Moore 12U",
-        "avatar_url": "logos/cache/96bde050f6cbf792.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-24T00:30:00.000Z",
-      "end_ts": "2026-09-24T02:15:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "sJ8VQ6fHkJAt",
+      "cobras_team_key": "decicco10u",
+      "cobras_team_name": "10U DeCicco"
     }
   },
   {
     "teamKey": "baillargeon13u",
     "teamName": "13U Baillargeon",
-    "season": "Fall 2026",
     "game": {
-      "id": "4a16f24d-1882-4966-bb55-ae758d57aac8",
+      "id": "87cf97b9-28b7-4d50-a328-6b5d65f2771d",
       "opponent_team": {
-        "name": "SBA Raiders 13u - Hedrick",
-        "avatar_url": "logos/cache/cf6f1ea09d156fff.jpg"
+        "name": "Cobras JR Memorial"
       },
-      "is_full_day": false,
-      "start_ts": "2026-09-25T22:30:00.000Z",
-      "end_ts": "2026-09-26T00:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-04-16T00:00:00.000Z",
+      "end_ts": "2027-04-17T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kTpmcwbSxdDR"
-    }
-  },
-  {
-    "teamKey": "lennon11u",
-    "teamName": "11U Lennon",
-    "season": "Fall 2026",
-    "game": {
-      "id": "fa04e8ab-8b52-4b7e-9878-b339d315ce28",
-      "opponent_team": {
-        "name": "SBA Raiders 11U - Simmons",
-        "avatar_url": "logos/cache/241cb70b84dee871.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-25T22:30:00.000Z",
-      "end_ts": "2026-09-26T00:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kzFVJtSX9Brn"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "a45043f4-5596-4537-b7da-9ba308dbc9d4",
-      "opponent_team": {
-        "name": "2026 Fall 9U Wauconda Wreckers"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-25T22:30:00.000Z",
-      "end_ts": "2026-09-26T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "53543ffc-3b9d-4356-8c0c-78823bdb3018",
-      "opponent_team": {
-        "name": "Top Tier MC - Neumann/Slowinski 10U",
-        "avatar_url": "logos/cache/a6148ee413c34948.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-26T00:30:00.000Z",
-      "end_ts": "2026-09-26T02:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
-    }
-  },
-  {
-    "teamKey": "meraz12u",
-    "teamName": "12U Meraz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "72caae43-c7cf-4487-9669-241a233cb33d",
-      "opponent_team": {
-        "name": "SBA Raiders-LoPresti 12U",
-        "avatar_url": "logos/cache/53977c63aaa513c9.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-26T00:30:00.000Z",
-      "end_ts": "2026-09-26T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "BmhjNVz0W5gR"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "b450590e-59e3-4429-b7e8-c0b35fbfde3c",
-      "opponent_team": {
-        "name": "SBA Raiders Duff 9U",
-        "avatar_url": "logos/cache/f20f04ed313bf075.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-26T14:00:00.000Z",
-      "end_ts": "2026-09-26T15:45:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "fa6f1770-1db4-4815-912b-c4e02db153d0",
-      "opponent_team": {
-        "name": "Arlington Cardinals - 12U White (FALL)"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-26T16:15:00.000Z",
-      "end_ts": "2026-09-26T18:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "bozer11u",
-    "teamName": "11U Bozer",
-    "season": "Fall 2026",
-    "game": {
-      "id": "92a9af05-1170-403b-9e0f-ad4f0a311637",
-      "opponent_team": {
-        "name": "Genoa City"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-27T15:00:00.000Z",
-      "end_ts": "2026-09-27T16:45:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jo418sCgCDyw"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "2bfa8776-272a-4c04-80d3-9e90371e4516",
-      "opponent_team": {
-        "name": "Grayslake Sliders 9U",
-        "avatar_url": "logos/cache/58ae10d03f19babd.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-27T17:00:00.000Z",
-      "end_ts": "2026-09-27T18:45:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "56880f21-1ced-4b64-baf7-8ae58e819ddd",
-      "opponent_team": {
-        "name": "Elite NW 10U Wintersdorf",
-        "avatar_url": "logos/cache/cb3cb9ca826c26b6.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-27T19:00:00.000Z",
-      "end_ts": "2026-09-27T20:45:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "59b93419-8a14-46e6-b967-86924d1764e1",
-      "opponent_team": {
-        "name": "LITH Thunder Black 12U",
-        "avatar_url": "logos/cache/ac342eece2cac204.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-27T19:30:00.000Z",
-      "end_ts": "2026-09-27T21:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
-    "game": {
-      "id": "8aaa56bf-083b-49b5-985a-73a9f1214c08",
-      "opponent_team": {
-        "name": "Grayslake Coyotes 10U",
-        "avatar_url": "logos/cache/34a037169ee1c6af.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-27T20:00:00.000Z",
-      "end_ts": "2026-09-27T22:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
-    }
-  },
-  {
-    "teamKey": "meraz12u",
-    "teamName": "12U Meraz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "ccce8207-ae64-49d8-9bd7-529234d58d1e",
-      "opponent_team": {
-        "name": "Elite NW 12U Milazzo",
-        "avatar_url": "logos/cache/3ad149bda8ac7938.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-27T22:00:00.000Z",
-      "end_ts": "2026-09-28T00:35:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "BmhjNVz0W5gR"
-    }
-  },
-  {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
-    "game": {
-      "id": "fcedaab2-9ce2-40e2-afac-ba4f0102a0a1",
-      "opponent_team": {
-        "name": "Elite Rodriguez 14U"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-09-30T00:00:00.000Z",
-      "end_ts": "2026-09-30T02:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
     }
   },
   {
     "teamKey": "thiemeyer13u",
     "teamName": "13U Thiemeyer",
-    "season": "Fall 2026",
     "game": {
-      "id": "843c5cad-87f1-40a0-88c0-bc791d81552f",
+      "id": "396351cd-b6f9-4afd-8449-144d1f1bfd0d",
       "opponent_team": {
         "name": ""
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-02T21:30:00.000Z",
-      "end_ts": "2026-10-02T22:30:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-04-16T00:00:00.000Z",
+      "end_ts": "2027-04-17T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5OzlwlXAAYDd"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "a4c5e552-df0f-446f-bbd1-b8efd1ec15b8",
-      "opponent_team": {
-        "name": "SBA Raiders 10U",
-        "avatar_url": "logos/cache/cc2236e6be994dcc.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-10-02T22:30:00.000Z",
-      "end_ts": "2026-10-03T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
     }
   },
   {
     "teamKey": "lennon11u",
     "teamName": "11U Lennon",
-    "season": "Fall 2026",
     "game": {
-      "id": "7f527b52-7c21-45b7-9349-afd4e0d5d2d8",
+      "id": "a47971e5-52c2-4db1-92d1-d3da38581e4c",
       "opponent_team": {
-        "name": "Elite NW 11U Smerling",
-        "avatar_url": "logos/cache/fb3378e63207c74e.jpg"
+        "name": "Jr Memorial "
       },
       "is_full_day": false,
-      "start_ts": "2026-10-02T22:30:00.000Z",
-      "end_ts": "2026-10-03T00:30:00.000Z",
+      "start_ts": "2027-04-16T22:00:00.000Z",
+      "end_ts": "2027-04-16T23:00:00.000Z",
       "timezone": "America/Chicago",
-      "home_away": "home",
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kzFVJtSX9Brn"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "f3f56aba-0a39-43b9-98e0-f63373c96a41",
+      "opponent_team": {
+        "name": "Jr Memorial "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-17T00:00:00.000Z",
+      "end_ts": "2027-04-18T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
     "teamKey": "baillargeon13u",
     "teamName": "13U Baillargeon",
-    "season": "Fall 2026",
     "game": {
-      "id": "b916f2f1-2955-4ed4-9409-73500ee3c184",
+      "id": "55649bb3-69aa-4625-a399-8fb4e6eaa257",
       "opponent_team": {
-        "name": "Wauconda Wreckers - Fall 26’ - 13U",
-        "avatar_url": "logos/cache/54e5a50232b343ad.jpg"
+        "name": "Cobras JR Memorial"
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-03T00:30:00.000Z",
-      "end_ts": "2026-10-03T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-04-17T00:00:00.000Z",
+      "end_ts": "2027-04-18T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kTpmcwbSxdDR"
-    }
-  },
-  {
-    "teamKey": "lorenz12u",
-    "teamName": "12U Lorenz",
-    "season": "Fall 2026",
-    "game": {
-      "id": "45a075d7-adc1-4a55-9e48-479b1f4034f9",
-      "opponent_team": {
-        "name": "SBA Raiders-LoPresti 12U",
-        "avatar_url": "logos/cache/8eeb7a5cc184f7c0.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-10-03T00:30:00.000Z",
-      "end_ts": "2026-10-03T02:15:00.000Z",
-      "timezone": "America/New_York",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "jWdOuqoTjKow"
-    }
-  },
-  {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
-    "game": {
-      "id": "227ec302-4bea-4848-a091-dde93f4a545d",
-      "opponent_team": {
-        "name": "Trosky Illinois 9U",
-        "avatar_url": "logos/cache/21cb811b04efb646.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-10-03T00:30:00.000Z",
-      "end_ts": "2026-10-03T02:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
-    }
-  },
-  {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
-    "game": {
-      "id": "e951fe8c-2b54-4a65-8ccd-5ead3849f1d8",
-      "opponent_team": {
-        "name": "Lake Villa Eagles 10U-Kalina",
-        "avatar_url": "logos/cache/6e5363bd247b2b45.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-10-04T15:00:00.000Z",
-      "end_ts": "2026-10-04T17:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
     }
   },
   {
     "teamKey": "thiemeyer13u",
     "teamName": "13U Thiemeyer",
-    "season": "Fall 2026",
     "game": {
-      "id": "25878a9e-959a-45d6-9131-d6fb1149a4e8",
+      "id": "3a317ada-11e4-408f-ae5f-fa79f6787e9e",
       "opponent_team": {
-        "name": "Cary Trojans 13U Navy"
+        "name": ""
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-04T20:00:00.000Z",
-      "end_ts": "2026-10-04T22:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
+      "is_full_day": true,
+      "start_ts": "2027-04-17T00:00:00.000Z",
+      "end_ts": "2027-04-18T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5OzlwlXAAYDd"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
     }
   },
   {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
     "game": {
-      "id": "795ca95a-46b6-4de3-b96a-bcd90a0872b2",
+      "id": "644bc0b4-0400-4a0d-b695-7646c59ab679",
       "opponent_team": {
-        "name": "SBA 9U Graf",
-        "avatar_url": "logos/cache/3800b3d8b83a7987.jpg"
+        "name": "Jr Memorial "
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-07T22:30:00.000Z",
-      "end_ts": "2026-10-08T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
+      "is_full_day": true,
+      "start_ts": "2027-04-18T00:00:00.000Z",
+      "end_ts": "2027-04-19T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "529ea662-691d-4b35-8daa-cb187e30eee9",
+      "opponent_team": {
+        "name": "Jr Memorial "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-18T00:00:00.000Z",
+      "end_ts": "2027-04-19T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "581b490e-7805-4564-a985-19356767a6e9",
+      "opponent_team": {
+        "name": "Cobras JR Memorial"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-18T00:00:00.000Z",
+      "end_ts": "2027-04-19T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "0d20cae8-a3bf-4228-8e37-6f53cdeb475a",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-18T00:00:00.000Z",
+      "end_ts": "2027-04-19T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "489912d4-8120-4ae3-b44c-5f7a23ca99b0",
+      "opponent_team": {
+        "name": "Scheels Spring Championship-Springfield"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-23T00:00:00.000Z",
+      "end_ts": "2027-04-24T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "8fca33a0-8514-40b4-af58-2e454d5081c3",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-23T00:00:00.000Z",
+      "end_ts": "2027-04-24T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "f97d7b70-1387-40e0-8331-271a18bba66b",
+      "opponent_team": {
+        "name": "Scheels Spring Championship "
+      },
+      "is_full_day": false,
+      "start_ts": "2027-04-23T21:00:00.000Z",
+      "end_ts": "2027-04-23T22:00:00.000Z",
+      "timezone": "America/Chicago",
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "4b887145-210f-4690-bb23-b2213371e1b8",
+      "opponent_team": {
+        "name": "Scheels Spring Championship "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-24T00:00:00.000Z",
+      "end_ts": "2027-04-25T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "4b834696-1045-4a1d-9782-b7b2ebd85422",
+      "opponent_team": {
+        "name": "Scheels Spring Championship-Springfield"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-24T00:00:00.000Z",
+      "end_ts": "2027-04-25T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "06d0ecf9-4746-43b5-bd29-952fc5a7c1f7",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-24T00:00:00.000Z",
+      "end_ts": "2027-04-25T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "20529e49-04bf-45dd-a2e1-5f8b26d6d6ae",
+      "opponent_team": {
+        "name": "Scheels Spring Championship "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-25T00:00:00.000Z",
+      "end_ts": "2027-04-26T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "d53a15d6-2fde-4afc-bf9e-b389e584440c",
+      "opponent_team": {
+        "name": "Scheels Spring Championship-Springfield"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-25T00:00:00.000Z",
+      "end_ts": "2027-04-26T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "4bbb2db6-4e03-4317-b133-45477f7cda89",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-04-25T00:00:00.000Z",
+      "end_ts": "2027-04-26T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
     }
   },
   {
     "teamKey": "deubel8u",
     "teamName": "8U Deubel",
-    "season": "Fall 2026",
     "game": {
-      "id": "951db98e-a6e8-42e8-862d-1e62cebb0be1",
+      "id": "9d90a961-3366-4a4c-bbf7-b7f8fdcdd038",
       "opponent_team": {
-        "name": "Arlington Cardinals"
+        "name": ""
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-07T23:00:00.000Z",
-      "end_ts": "2026-10-08T00:45:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-04-30T00:00:00.000Z",
+      "end_ts": "2027-05-03T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "NJRBPnj0Dhk6"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+      "cobras_team_key": "deubel8u",
+      "cobras_team_name": "8U Deubel"
     }
   },
   {
     "teamKey": "baillargeon13u",
     "teamName": "13U Baillargeon",
-    "season": "Fall 2026",
     "game": {
-      "id": "aad78896-ae1b-4ea8-a183-fbf4a5dcc354",
+      "id": "1b0f0736-2c62-44d3-bd8e-caf770953d46",
       "opponent_team": {
-        "name": "13U Jr Badgers 2027"
+        "name": "Cream City Classic"
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-09T22:30:00.000Z",
-      "end_ts": "2026-10-10T00:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-05-07T00:00:00.000Z",
+      "end_ts": "2027-05-08T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kTpmcwbSxdDR"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "726ff682-4280-444e-97bd-716dd66eee54",
-      "opponent_team": {
-        "name": "10U Wauconda Wreckers - Super 10U",
-        "avatar_url": "logos/cache/90cd184fab320be1.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-10-09T22:30:00.000Z",
-      "end_ts": "2026-10-10T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "away",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
     }
   },
   {
     "teamKey": "lennon11u",
     "teamName": "11U Lennon",
-    "season": "Fall 2026",
     "game": {
-      "id": "42bb4cce-6cf4-43fa-a045-7fcc03476aa8",
+      "id": "2dcbf849-1398-43fe-9658-3b91cf2ef586",
       "opponent_team": {
-        "name": "Lake County Lightning 11U Fall",
-        "avatar_url": "logos/cache/be0b9c79df402258.jpg"
+        "name": "Cream City Classic "
       },
       "is_full_day": false,
-      "start_ts": "2026-10-09T22:30:00.000Z",
-      "end_ts": "2026-10-10T00:30:00.000Z",
+      "start_ts": "2027-05-07T22:00:00.000Z",
+      "end_ts": "2027-05-07T23:00:00.000Z",
       "timezone": "America/Chicago",
-      "home_away": "home",
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kzFVJtSX9Brn"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
-    "teamKey": "mcandrews9u",
-    "teamName": "9U McAndrews",
-    "season": "Fall 2026",
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
     "game": {
-      "id": "f2fcbc71-7086-48ee-a37c-422a969fa66a",
+      "id": "88807bff-84a8-454d-8afe-5a31d34173ff",
       "opponent_team": {
-        "name": "Top Tier West Freed"
+        "name": "Cream City Classic "
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-09T22:30:00.000Z",
-      "end_ts": "2026-10-10T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-05-08T00:00:00.000Z",
+      "end_ts": "2027-05-09T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "eVa0Vr948vH4"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
     "game": {
-      "id": "076bac65-840c-4e0b-839b-6c8db2dbdc64",
+      "id": "ac814e12-6b5c-4020-8da1-62b665613e8c",
       "opponent_team": {
-        "name": "Northwest Travelers - 10U Gold",
-        "avatar_url": "logos/cache/1519d122e36fe61e.jpg"
+        "name": "Cream City Classic"
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-10T00:30:00.000Z",
-      "end_ts": "2026-10-10T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-05-08T00:00:00.000Z",
+      "end_ts": "2027-05-09T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
     }
   },
   {
-    "teamKey": "decicco10u",
-    "teamName": "10U DeCicco",
-    "season": "Fall 2026",
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
     "game": {
-      "id": "051b66f3-d93f-4145-8641-abed82a32814",
+      "id": "ad32d3cc-fcae-4253-b55a-fc70e249ab14",
       "opponent_team": {
-        "name": "Ironman- Nisenson 10U"
+        "name": "Cream City Classic "
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-10T00:30:00.000Z",
-      "end_ts": "2026-10-10T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-05-09T00:00:00.000Z",
+      "end_ts": "2027-05-10T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "tHsuttzldgTo"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
-    "teamKey": "meraz12u",
-    "teamName": "12U Meraz",
-    "season": "Fall 2026",
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
     "game": {
-      "id": "36bfee84-f769-4bb3-81bb-c7b8efe55a8e",
+      "id": "a1ecd48a-a7e5-4a3c-b32b-ad338901d5f9",
       "opponent_team": {
-        "name": "Algonquin Cyclones 12U"
+        "name": "Cream City Classic"
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-10T00:30:00.000Z",
-      "end_ts": "2026-10-10T02:30:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-05-09T00:00:00.000Z",
+      "end_ts": "2027-05-10T00:00:00.000Z",
+      "timezone": null,
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "BmhjNVz0W5gR"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "4e149f8d-6313-4533-9a58-db997979ead9",
+      "opponent_team": {
+        "name": "Cream City Classic "
+      },
+      "is_full_day": false,
+      "start_ts": "2027-05-09T12:00:00.000Z",
+      "end_ts": "2027-05-09T13:00:00.000Z",
+      "timezone": "America/Chicago",
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
     }
   },
   {
     "teamKey": "thiemeyer13u",
     "teamName": "13U Thiemeyer",
-    "season": "Fall 2026",
     "game": {
-      "id": "9d244dba-fc23-4661-80a2-9f89e9685390",
+      "id": "7adec10d-540c-4c25-a431-496823f27399",
       "opponent_team": {
-        "name": "13U Jr Badgers 2027"
+        "name": ""
       },
-      "is_full_day": false,
-      "start_ts": "2026-10-10T00:30:00.000Z",
-      "end_ts": "2026-10-10T02:30:00.000Z",
-      "timezone": "America/Detroit",
-      "home_away": "home",
+      "is_full_day": true,
+      "start_ts": "2027-05-15T00:00:00.000Z",
+      "end_ts": "2027-05-17T00:00:00.000Z",
+      "timezone": null,
+      "home_away": "away",
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5OzlwlXAAYDd"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
     }
   },
   {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
+    "teamKey": "deubel8u",
+    "teamName": "8U Deubel",
     "game": {
-      "id": "3073a774-7d54-408b-82bc-2552b1b3c6e6",
+      "id": "c6166df7-c8e1-4a5f-bf47-14a89dc1e4fb",
       "opponent_team": {
-        "name": "Bennieboys 14"
+        "name": "Wreck the diamond"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-20T00:00:00.000Z",
+      "end_ts": "2027-05-24T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+      "cobras_team_key": "deubel8u",
+      "cobras_team_name": "8U Deubel"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "4e79aa45-6a00-4163-9a01-05c9e72005e9",
+      "opponent_team": {
+        "name": "May Madness-The Rock"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-21T00:00:00.000Z",
+      "end_ts": "2027-05-22T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "decicco10u",
+    "teamName": "10U DeCicco",
+    "game": {
+      "id": "69045d23-7dfa-46d5-b21a-f3c9a4abc0d3",
+      "opponent_team": {
+        "name": "Field of Dreams"
       },
       "is_full_day": false,
-      "start_ts": "2026-10-10T18:00:00.000Z",
-      "end_ts": "2026-10-10T20:00:00.000Z",
+      "start_ts": "2027-05-21T18:00:00.000Z",
+      "end_ts": "2027-05-21T19:00:00.000Z",
+      "timezone": "America/Chicago",
+      "home_away": "away",
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "sJ8VQ6fHkJAt",
+      "cobras_team_key": "decicco10u",
+      "cobras_team_name": "10U DeCicco"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "1b547d7a-999d-4fbc-a1dc-3a79230afa73",
+      "opponent_team": {
+        "name": "May Madness-The Rock"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-22T00:00:00.000Z",
+      "end_ts": "2027-05-23T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "2b8134c1-6cf5-4601-9080-4f0880a546b1",
+      "opponent_team": {
+        "name": "May Madness-The Rock"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-23T00:00:00.000Z",
+      "end_ts": "2027-05-24T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "deubel8u",
+    "teamName": "8U Deubel",
+    "game": {
+      "id": "0beaa2f9-1e05-4eeb-a106-5ee8a93af167",
+      "opponent_team": {
+        "name": "CDBL Tournament"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-28T00:00:00.000Z",
+      "end_ts": "2027-05-31T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+      "cobras_team_key": "deubel8u",
+      "cobras_team_name": "8U Deubel"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "4d053aee-6d40-42c7-b102-9f6b55724059",
+      "opponent_team": {
+        "name": "Primetime Wilson A2000"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-28T00:00:00.000Z",
+      "end_ts": "2027-05-29T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "3426dda4-e841-4811-86df-9838a8b4c3c7",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-28T00:00:00.000Z",
+      "end_ts": "2027-05-31T00:00:00.000Z",
+      "timezone": null,
+      "home_away": "away",
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "b39c7386-00ed-45fa-a7d8-e5c3b51ba0b8",
+      "opponent_team": {
+        "name": "Primetime Wilson A2000"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-29T00:00:00.000Z",
+      "end_ts": "2027-05-30T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "803bfc8d-bb6f-4db8-84ff-88b39a287101",
+      "opponent_team": {
+        "name": "Primetime Wilson A2000"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-30T00:00:00.000Z",
+      "end_ts": "2027-05-31T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "20ba453a-7346-4e25-ad5a-0e341beb8d14",
+      "opponent_team": {
+        "name": "Primetime Wilson A2000"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-05-31T00:00:00.000Z",
+      "end_ts": "2027-06-01T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "deubel8u",
+    "teamName": "8U Deubel",
+    "game": {
+      "id": "b080f9da-6f35-4502-8548-4d88a0a3e440",
+      "opponent_team": {
+        "name": "Cobras for a cause"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-03T00:00:00.000Z",
+      "end_ts": "2027-06-07T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+      "cobras_team_key": "deubel8u",
+      "cobras_team_name": "8U Deubel"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "efd4dab1-4846-47a9-83f2-c28106ad4d4b",
+      "opponent_team": {
+        "name": "Cobras For A Cause"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-03T00:00:00.000Z",
+      "end_ts": "2027-06-04T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "28264a85-4646-4130-b26e-e82d228a2392",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-03T00:00:00.000Z",
+      "end_ts": "2027-06-04T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "dean15u",
+    "teamName": "15U Dean",
+    "game": {
+      "id": "fc0e881a-bea7-4857-b77b-4dec0d5ff44a",
+      "opponent_team": {
+        "name": "Cobras for a Cause"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-03T00:00:00.000Z",
+      "end_ts": "2027-06-07T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+      "cobras_team_key": "dean15u",
+      "cobras_team_name": "15U Dean"
+    }
+  },
+  {
+    "teamKey": "bivona16u",
+    "teamName": "16U Bivona",
+    "game": {
+      "id": "cf29f546-8772-404b-872e-fac22ba0dc78",
+      "opponent_team": {
+        "name": "Cobras for a Cause"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-03T00:00:00.000Z",
+      "end_ts": "2027-06-07T00:00:00.000Z",
+      "timezone": null,
+      "home_away": "home",
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "0RCgZGTIBrgh",
+      "cobras_team_key": "bivona16u",
+      "cobras_team_name": "16U Bivona"
+    }
+  },
+  {
+    "teamKey": "deubel17u",
+    "teamName": "17U Deubel",
+    "game": {
+      "id": "ba1b7f92-289b-4cc3-a8ff-c6537a595203",
+      "opponent_team": {
+        "name": "Cobras For a Cause"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-03T00:00:00.000Z",
+      "end_ts": "2027-06-07T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+      "cobras_team_key": "deubel17u",
+      "cobras_team_name": "17U Deubel"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "0d28a1e1-a67a-4c60-9023-7db395e4b7ab",
+      "opponent_team": {
+        "name": "Cobras For A Cause"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-04T00:00:00.000Z",
+      "end_ts": "2027-06-05T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "52cb8986-8caf-4b49-967d-0ab1c96ade7c",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-04T00:00:00.000Z",
+      "end_ts": "2027-06-05T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "decicco10u",
+    "teamName": "10U DeCicco",
+    "game": {
+      "id": "d4172cf7-0465-4c48-a4f8-707d1099b44a",
+      "opponent_team": {
+        "name": "Cobras for a Cause"
+      },
+      "is_full_day": false,
+      "start_ts": "2027-06-04T18:00:00.000Z",
+      "end_ts": "2027-06-04T19:00:00.000Z",
       "timezone": "America/Chicago",
       "home_away": "home",
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
-    }
-  },
-  {
-    "teamKey": "boettcher14u",
-    "teamName": "14U Boettcher",
-    "season": "Fall 2026",
-    "game": {
-      "id": "4273d2f8-d35f-4071-9b07-d0e827e43ac0",
-      "opponent_team": {
-        "name": "Bennieboys 14"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-10-10T20:00:00.000Z",
-      "end_ts": "2026-10-10T22:00:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "5FbGFaKkWCHQ"
-    }
-  },
-  {
-    "teamKey": "hansen10u",
-    "teamName": "10U Hansen",
-    "season": "Fall 2026",
-    "game": {
-      "id": "4d231ff4-0208-4cb5-9726-9bdb75311377",
-      "opponent_team": {
-        "name": "Trosky Baseball Barrington 10U",
-        "avatar_url": "logos/cache/dafe95759bcd00fd.jpg"
-      },
-      "is_full_day": false,
-      "start_ts": "2026-10-16T22:30:00.000Z",
-      "end_ts": "2026-10-17T00:15:00.000Z",
-      "timezone": "America/Chicago",
-      "home_away": "home",
-      "has_videos_available": false,
-      "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "glieJ5HMvC0j"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "sJ8VQ6fHkJAt",
+      "cobras_team_key": "decicco10u",
+      "cobras_team_name": "10U DeCicco"
     }
   },
   {
     "teamKey": "lennon11u",
     "teamName": "11U Lennon",
-    "season": "Fall 2026",
     "game": {
-      "id": "5377af70-7917-48a5-a0d3-b700c4c425db",
+      "id": "afd4dbf0-b3b6-4e1e-a775-7ac4404203ea",
       "opponent_team": {
-        "name": "Grayslake Coyotes 11U",
-        "avatar_url": "logos/cache/5eb4997bfba6caf3.jpg"
+        "name": "Cobras For A Cause "
       },
       "is_full_day": false,
-      "start_ts": "2026-10-16T22:30:00.000Z",
-      "end_ts": "2026-10-17T00:30:00.000Z",
+      "start_ts": "2027-06-04T22:00:00.000Z",
+      "end_ts": "2027-06-04T23:00:00.000Z",
       "timezone": "America/Chicago",
-      "home_away": "home",
       "has_videos_available": false,
       "has_live_stream": false,
-      "cobras_gamechanger_season": "Fall 2026",
-      "cobras_gamechanger_team_id": "kzFVJtSX9Brn"
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "21d3c54c-448e-46b9-b9c5-d1fdeca36183",
+      "opponent_team": {
+        "name": "Cobras For A Cause "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-05T00:00:00.000Z",
+      "end_ts": "2027-06-06T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "ff989d97-19f0-4baf-a18d-409e6c03c997",
+      "opponent_team": {
+        "name": "Cobras For A Cause"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-05T00:00:00.000Z",
+      "end_ts": "2027-06-06T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "5f6896cc-2e74-44ab-960c-965683ddf08a",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-05T00:00:00.000Z",
+      "end_ts": "2027-06-06T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "f329edfb-9d4f-425e-aa02-03a2e2369164",
+      "opponent_team": {
+        "name": "Cobras For A Cause "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-06T00:00:00.000Z",
+      "end_ts": "2027-06-07T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "67dac677-39f4-4a4d-b546-69064630e32c",
+      "opponent_team": {
+        "name": "Cobras For A Cause"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-06T00:00:00.000Z",
+      "end_ts": "2027-06-07T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "edb167a1-d788-47aa-940d-f40f047e9a56",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-06T00:00:00.000Z",
+      "end_ts": "2027-06-07T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "777824fa-8476-46c8-a9b5-3cdf9f7b6a87",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-10T00:00:00.000Z",
+      "end_ts": "2027-06-11T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "bivona16u",
+    "teamName": "16U Bivona",
+    "game": {
+      "id": "472cc0db-cb82-4fdf-ab90-814189815e61",
+      "opponent_team": {
+        "name": "ISU Prospect Series"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-10T00:00:00.000Z",
+      "end_ts": "2027-06-14T00:00:00.000Z",
+      "timezone": null,
+      "home_away": "away",
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "0RCgZGTIBrgh",
+      "cobras_team_key": "bivona16u",
+      "cobras_team_name": "16U Bivona"
+    }
+  },
+  {
+    "teamKey": "deubel17u",
+    "teamName": "17U Deubel",
+    "game": {
+      "id": "5c3cb2f3-6ac5-45a5-97dd-e7f83f859bba",
+      "opponent_team": {
+        "name": "Primetime Carthage"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-10T00:00:00.000Z",
+      "end_ts": "2027-06-14T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+      "cobras_team_key": "deubel17u",
+      "cobras_team_name": "17U Deubel"
+    }
+  },
+  {
+    "teamKey": "deubel8u",
+    "teamName": "8U Deubel",
+    "game": {
+      "id": "bba82918-f53a-4735-bc63-5eb20d29725e",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-11T00:00:00.000Z",
+      "end_ts": "2027-06-14T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+      "cobras_team_key": "deubel8u",
+      "cobras_team_name": "8U Deubel"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "ad0e92c5-93d9-470d-b481-f7d913c64097",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-11T00:00:00.000Z",
+      "end_ts": "2027-06-12T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "dean15u",
+    "teamName": "15U Dean",
+    "game": {
+      "id": "b8411b32-3770-4534-9762-558fce9c6a9d",
+      "opponent_team": {
+        "name": "The Show Windy City"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-11T00:00:00.000Z",
+      "end_ts": "2027-06-14T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+      "cobras_team_key": "dean15u",
+      "cobras_team_name": "15U Dean"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "1e63dcc3-60f4-4c96-8f6d-59125d591f8b",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-12T00:00:00.000Z",
+      "end_ts": "2027-06-13T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "e6e2fd6e-b176-4d44-987a-3061176e7092",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-13T00:00:00.000Z",
+      "end_ts": "2027-06-14T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "392cccf1-2250-43e7-95c0-ac6a143f132f",
+      "opponent_team": {
+        "name": "Smoky Mountain Grand Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-17T00:00:00.000Z",
+      "end_ts": "2027-06-18T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "168f7eed-4865-4d6a-aa14-56c07d37e1e0",
+      "opponent_team": {
+        "name": "Smoky Mountain Grand Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-17T00:00:00.000Z",
+      "end_ts": "2027-06-18T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "dean15u",
+    "teamName": "15U Dean",
+    "game": {
+      "id": "1aad72d7-a6ca-4152-9287-d29c98a551e6",
+      "opponent_team": {
+        "name": "King of the Rock"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-17T00:00:00.000Z",
+      "end_ts": "2027-06-21T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+      "cobras_team_key": "dean15u",
+      "cobras_team_name": "15U Dean"
+    }
+  },
+  {
+    "teamKey": "deubel17u",
+    "teamName": "17U Deubel",
+    "game": {
+      "id": "902fefac-9c1e-4f05-ac0e-6d68136c0a22",
+      "opponent_team": {
+        "name": "PG"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-17T00:00:00.000Z",
+      "end_ts": "2027-06-22T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+      "cobras_team_key": "deubel17u",
+      "cobras_team_name": "17U Deubel"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "28e54ee6-fc6e-4299-8e77-0e3271f7b11e",
+      "opponent_team": {
+        "name": "Smoky Mountain Grand Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-18T00:00:00.000Z",
+      "end_ts": "2027-06-19T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "3d091396-df6f-49df-85a9-06ff8c2279c9",
+      "opponent_team": {
+        "name": "Smoky Mountain Grand Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-18T00:00:00.000Z",
+      "end_ts": "2027-06-19T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "4cd4e775-5072-4263-b7d9-310648bb9ee8",
+      "opponent_team": {
+        "name": "Smoky Mountain Grand Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-19T00:00:00.000Z",
+      "end_ts": "2027-06-20T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "fecda73d-3ea9-41c5-9410-64d66bdc9078",
+      "opponent_team": {
+        "name": "Smoky Mountain Grand Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-19T00:00:00.000Z",
+      "end_ts": "2027-06-20T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "9bd8422a-dab1-4d54-b72b-670674053453",
+      "opponent_team": {
+        "name": "Smoky Mountain Grand Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-20T00:00:00.000Z",
+      "end_ts": "2027-06-21T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "ad4b4851-0e4b-418f-94e3-0270d8e93106",
+      "opponent_team": {
+        "name": "Smoky Mountain Grand Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-20T00:00:00.000Z",
+      "end_ts": "2027-06-21T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "deubel17u",
+    "teamName": "17U Deubel",
+    "game": {
+      "id": "1e7984cd-f47a-4c5a-9133-e2caab041d4f",
+      "opponent_team": {
+        "name": "Ghost Town Games Dells"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-23T00:00:00.000Z",
+      "end_ts": "2027-06-28T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+      "cobras_team_key": "deubel17u",
+      "cobras_team_name": "17U Deubel"
+    }
+  },
+  {
+    "teamKey": "dean15u",
+    "teamName": "15U Dean",
+    "game": {
+      "id": "725af18d-2db3-4530-b75b-68a009d4bcc6",
+      "opponent_team": {
+        "name": "Primetime HS Wisconsin Nationals"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-24T00:00:00.000Z",
+      "end_ts": "2027-06-28T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+      "cobras_team_key": "dean15u",
+      "cobras_team_name": "15U Dean"
+    }
+  },
+  {
+    "teamKey": "deubel8u",
+    "teamName": "8U Deubel",
+    "game": {
+      "id": "16f8fdc9-a389-4efe-a439-47ea2d595b8c",
+      "opponent_team": {
+        "name": "Ghost Town Games"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-25T00:00:00.000Z",
+      "end_ts": "2027-06-28T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "HpyX9c7nmSN8",
+      "cobras_team_key": "deubel8u",
+      "cobras_team_name": "8U Deubel"
+    }
+  },
+  {
+    "teamKey": "thiemeyer13u",
+    "teamName": "13U Thiemeyer",
+    "game": {
+      "id": "8f6524da-aad2-4ea8-97a8-844c5eb564f6",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-06-25T00:00:00.000Z",
+      "end_ts": "2027-06-28T00:00:00.000Z",
+      "timezone": null,
+      "home_away": "away",
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "5PjhueQreHIu",
+      "cobras_team_key": "thiemeyer13u",
+      "cobras_team_name": "13U Thiemeyer"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "7466a2a8-324d-4407-bd9b-68e04898b985",
+      "opponent_team": {
+        "name": "PBT World Series "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-01T00:00:00.000Z",
+      "end_ts": "2027-07-02T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "c022a1ea-d50b-4a78-92ee-f53f41490664",
+      "opponent_team": {
+        "name": "PBT World Series"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-01T00:00:00.000Z",
+      "end_ts": "2027-07-02T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "e68e57dc-9f4c-49c3-9c29-c44df01a1c97",
+      "opponent_team": {
+        "name": "PBT World Series "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-02T00:00:00.000Z",
+      "end_ts": "2027-07-03T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "805b81f8-49ee-42c0-abd6-11a927b2cd5a",
+      "opponent_team": {
+        "name": "PBT World Series"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-02T00:00:00.000Z",
+      "end_ts": "2027-07-03T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "ea535fce-5e7e-4b42-aff5-5443fc2c59d2",
+      "opponent_team": {
+        "name": "PBT World Series "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-03T00:00:00.000Z",
+      "end_ts": "2027-07-04T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "edf51bee-cbe6-41e8-94b3-942497df9cef",
+      "opponent_team": {
+        "name": "PBT World Series"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-03T00:00:00.000Z",
+      "end_ts": "2027-07-04T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "lennon11u",
+    "teamName": "11U Lennon",
+    "game": {
+      "id": "4bd07900-742e-4a78-b4b3-6a7b833e272c",
+      "opponent_team": {
+        "name": "PBT World Series "
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-04T00:00:00.000Z",
+      "end_ts": "2027-07-05T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "UnGxOaoxiEVq",
+      "cobras_team_key": "lennon11u",
+      "cobras_team_name": "11U Lennon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "e1dca510-05ba-4113-bad7-b41089990c3b",
+      "opponent_team": {
+        "name": "PBT World Series"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-04T00:00:00.000Z",
+      "end_ts": "2027-07-05T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "33fd25ee-4fa8-497a-bdf3-98cfdddda1d5",
+      "opponent_team": {
+        "name": "PG BCS/WWBA Midwest Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-08T00:00:00.000Z",
+      "end_ts": "2027-07-09T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "dean15u",
+    "teamName": "15U Dean",
+    "game": {
+      "id": "b341ad14-e5c8-4bf9-b843-6715c4aeb1dd",
+      "opponent_team": {
+        "name": "Primetime HS NIU Classic"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-08T00:00:00.000Z",
+      "end_ts": "2027-07-12T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+      "cobras_team_key": "dean15u",
+      "cobras_team_name": "15U Dean"
+    }
+  },
+  {
+    "teamKey": "deubel17u",
+    "teamName": "17U Deubel",
+    "game": {
+      "id": "8ac827e1-d566-4d4e-b14c-1b500b1229b1",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-08T00:00:00.000Z",
+      "end_ts": "2027-07-12T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+      "cobras_team_key": "deubel17u",
+      "cobras_team_name": "17U Deubel"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "6a5fc5b0-91b6-41a8-bca8-07cc18ca8582",
+      "opponent_team": {
+        "name": "PG BCS/WWBA Midwest Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-09T00:00:00.000Z",
+      "end_ts": "2027-07-10T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "afcd19de-23f4-4975-afae-7222065a0cfe",
+      "opponent_team": {
+        "name": "PG BCS/WWBA Midwest Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-10T00:00:00.000Z",
+      "end_ts": "2027-07-11T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "baillargeon13u",
+    "teamName": "13U Baillargeon",
+    "game": {
+      "id": "868f6f7a-3998-4138-bc59-56bb3d5c131f",
+      "opponent_team": {
+        "name": "PG BCS/WWBA Midwest Championship"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-11T00:00:00.000Z",
+      "end_ts": "2027-07-12T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "BSa7n2W20PKZ",
+      "cobras_team_key": "baillargeon13u",
+      "cobras_team_name": "13U Baillargeon"
+    }
+  },
+  {
+    "teamKey": "bivona16u",
+    "teamName": "16U Bivona",
+    "game": {
+      "id": "6a7a2014-4fed-4559-96f1-1485370a5dc7",
+      "opponent_team": {
+        "name": "Pastime Notre Dame"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-15T00:00:00.000Z",
+      "end_ts": "2027-07-18T00:00:00.000Z",
+      "timezone": null,
+      "home_away": "away",
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "0RCgZGTIBrgh",
+      "cobras_team_key": "bivona16u",
+      "cobras_team_name": "16U Bivona"
+    }
+  },
+  {
+    "teamKey": "deubel17u",
+    "teamName": "17U Deubel",
+    "game": {
+      "id": "e4c03b0b-782f-4ebf-a00a-13bf7d7314ae",
+      "opponent_team": {
+        "name": "PBT Summer Championships"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-15T00:00:00.000Z",
+      "end_ts": "2027-07-20T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+      "cobras_team_key": "deubel17u",
+      "cobras_team_name": "17U Deubel"
+    }
+  },
+  {
+    "teamKey": "dean15u",
+    "teamName": "15U Dean",
+    "game": {
+      "id": "ebccb2d4-c0ad-4896-a84a-1f01f99375d2",
+      "opponent_team": {
+        "name": "Big Foot Battle"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-16T00:00:00.000Z",
+      "end_ts": "2027-07-19T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+      "cobras_team_key": "dean15u",
+      "cobras_team_name": "15U Dean"
+    }
+  },
+  {
+    "teamKey": "dean15u",
+    "teamName": "15U Dean",
+    "game": {
+      "id": "84f85800-3cfc-4351-8144-09824a5cb306",
+      "opponent_team": {
+        "name": "Indy Circle City Cup"
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-22T00:00:00.000Z",
+      "end_ts": "2027-07-26T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "3aWuYJhsP84t",
+      "cobras_team_key": "dean15u",
+      "cobras_team_name": "15U Dean"
+    }
+  },
+  {
+    "teamKey": "deubel17u",
+    "teamName": "17U Deubel",
+    "game": {
+      "id": "f8f76b46-f51b-42f7-9323-0356f2cff51e",
+      "opponent_team": {
+        "name": ""
+      },
+      "is_full_day": true,
+      "start_ts": "2027-07-29T00:00:00.000Z",
+      "end_ts": "2027-08-03T00:00:00.000Z",
+      "timezone": null,
+      "has_videos_available": false,
+      "has_live_stream": false,
+      "cobras_gamechanger_season": "Spring 2027",
+      "cobras_gamechanger_team_id": "i2EbgTzfvuYS",
+      "cobras_team_key": "deubel17u",
+      "cobras_team_name": "17U Deubel"
     }
   }
 ]
