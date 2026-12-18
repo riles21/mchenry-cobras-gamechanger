@@ -1,47 +1,17 @@
 {
-  "generatedAt": "2026-12-18T03:24:56.023Z",
+  "generatedAt": "2026-12-18T11:49:21.228Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 178,
+  "eventCount": 176,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 66,
+    "indoor": 64,
     "practice": 0
   },
   "events": [
-    {
-      "id": "allbooked-119526787_639305532000000000",
-      "type": "indoor",
-      "title": "10U Hansen",
-      "start": "2026-11-17T17:00:00-06:00",
-      "end": "2026-11-17T19:00:00-06:00",
-      "teamKey": "hansen10u",
-      "teamName": "10U Hansen",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "10U Hansen (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526787_639305532000000000"
-    },
-    {
-      "id": "allbooked-119526788_639305604000000000",
-      "type": "indoor",
-      "title": "15U Dean",
-      "start": "2026-11-17T19:00:00-06:00",
-      "end": "2026-11-17T21:00:00-06:00",
-      "teamKey": "dean15u",
-      "teamName": "15U Dean",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "15U Dean (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526788_639305604000000000"
-    },
     {
       "id": "allbooked-119526800_639306468000000000",
       "type": "indoor",
