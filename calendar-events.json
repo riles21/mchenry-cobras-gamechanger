@@ -1,47 +1,17 @@
 {
-  "generatedAt": "2026-12-20T02:59:50.223Z",
+  "generatedAt": "2026-12-20T11:26:24.786Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 175,
+  "eventCount": 173,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 63,
+    "indoor": 61,
     "practice": 0
   },
   "events": [
-    {
-      "id": "allbooked-119526805_639307260000000000",
-      "type": "indoor",
-      "title": "9U McAndrews",
-      "start": "2026-11-19T17:00:00-06:00",
-      "end": "2026-11-19T19:00:00-06:00",
-      "teamKey": "mcandrews9u",
-      "teamName": "9U McAndrews",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "9U McAndrews (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526805_639307260000000000"
-    },
-    {
-      "id": "allbooked-119526815_639307332000000000",
-      "type": "indoor",
-      "title": "14U Boettcher",
-      "start": "2026-11-19T19:00:00-06:00",
-      "end": "2026-11-19T21:00:00-06:00",
-      "teamKey": "boettcher14u",
-      "teamName": "14U Boettcher",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "14U Boettcher (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526815_639307332000000000"
-    },
     {
       "id": "allbooked-119526819_639308124000000000",
       "type": "indoor",
