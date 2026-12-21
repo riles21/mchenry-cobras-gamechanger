@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T13:54:17.571Z",
+  "generatedAt": "2026-12-21T23:56:52.768Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 172,
+  "eventCount": 167,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 60,
+    "indoor": 55,
     "practice": 0
   },
   "events": [
@@ -699,21 +699,6 @@
       "allBookedUid": "119526795_639336636000000000"
     },
     {
-      "id": "allbooked-119526800_639336708000000000",
-      "type": "indoor",
-      "title": "17U Deubel",
-      "start": "2026-12-23T19:00:00-06:00",
-      "end": "2026-12-23T21:00:00-06:00",
-      "teamKey": "deubel17u",
-      "teamName": "17U Deubel",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "17U Deubel (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526800_639336708000000000"
-    },
-    {
       "id": "allbooked-119526805_639337500000000000",
       "type": "indoor",
       "title": "9U McAndrews",
@@ -742,66 +727,6 @@
       "description": "14U Boettcher (All Tunnels (Team))",
       "source": "AllBooked",
       "allBookedUid": "119526815_639337572000000000"
-    },
-    {
-      "id": "allbooked-119526819_639338364000000000",
-      "type": "indoor",
-      "title": "13U Thiemeyer",
-      "start": "2026-12-25T17:00:00-06:00",
-      "end": "2026-12-25T19:00:00-06:00",
-      "teamKey": "thiemeyer13u",
-      "teamName": "13U Thiemeyer",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "13U Thiemeyer (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526819_639338364000000000"
-    },
-    {
-      "id": "allbooked-125537314_639338904000000000",
-      "type": "indoor",
-      "title": "12U Lorenz",
-      "start": "2026-12-26T08:00:00-06:00",
-      "end": "2026-12-26T10:00:00-06:00",
-      "teamKey": "lorenz12u",
-      "teamName": "12U Lorenz",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "12U Lorenz (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "125537314_639338904000000000"
-    },
-    {
-      "id": "allbooked-119526837_639338976000000000",
-      "type": "indoor",
-      "title": "11U Bozer",
-      "start": "2026-12-26T10:00:00-06:00",
-      "end": "2026-12-26T12:00:00-06:00",
-      "teamKey": "bozer11u",
-      "teamName": "11U Bozer",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "11U Bozer (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526837_639338976000000000"
-    },
-    {
-      "id": "allbooked-119526842_639339048000000000",
-      "type": "indoor",
-      "title": "8U Deubel",
-      "start": "2026-12-26T12:00:00-06:00",
-      "end": "2026-12-26T14:00:00-06:00",
-      "teamKey": "deubel8u",
-      "teamName": "8U Deubel",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "8U Deubel (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526842_639339048000000000"
     },
     {
       "id": "allbooked-119526646_639339768000000000",
