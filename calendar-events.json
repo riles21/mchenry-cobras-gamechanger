@@ -1,32 +1,17 @@
 {
-  "generatedAt": "2026-12-21T03:21:14.096Z",
+  "generatedAt": "2026-12-21T13:54:17.571Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 173,
+  "eventCount": 172,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 61,
+    "indoor": 60,
     "practice": 0
   },
   "events": [
-    {
-      "id": "allbooked-119526819_639308124000000000",
-      "type": "indoor",
-      "title": "13U Thiemeyer",
-      "start": "2026-11-20T17:00:00-06:00",
-      "end": "2026-11-20T19:00:00-06:00",
-      "teamKey": "thiemeyer13u",
-      "teamName": "13U Thiemeyer",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "13U Thiemeyer (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526819_639308124000000000"
-    },
     {
       "id": "allbooked-119526842_639308808000000000",
       "type": "indoor",
