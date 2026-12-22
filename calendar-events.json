@@ -1,32 +1,17 @@
 {
-  "generatedAt": "2026-12-22T05:15:44.515Z",
+  "generatedAt": "2026-12-22T13:15:14.544Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 167,
+  "eventCount": 166,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 55,
+    "indoor": 54,
     "practice": 0
   },
   "events": [
-    {
-      "id": "allbooked-119526842_639308808000000000",
-      "type": "indoor",
-      "title": "8U Deubel",
-      "start": "2026-11-21T12:00:00-06:00",
-      "end": "2026-11-21T14:00:00-06:00",
-      "teamKey": "deubel8u",
-      "teamName": "8U Deubel",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "8U Deubel (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526842_639308808000000000"
-    },
     {
       "id": "allbooked-119526775_639310716000000000",
       "type": "indoor",
