@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T13:15:14.544Z",
+  "generatedAt": "2026-12-22T22:39:43.436Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 166,
+  "eventCount": 164,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 54,
+    "indoor": 52,
     "practice": 0
   },
   "events": [
@@ -684,21 +684,6 @@
       "allBookedUid": "119526795_639336636000000000"
     },
     {
-      "id": "allbooked-119526805_639337500000000000",
-      "type": "indoor",
-      "title": "9U McAndrews",
-      "start": "2026-12-24T17:00:00-06:00",
-      "end": "2026-12-24T19:00:00-06:00",
-      "teamKey": "mcandrews9u",
-      "teamName": "9U McAndrews",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "9U McAndrews (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526805_639337500000000000"
-    },
-    {
       "id": "allbooked-119526815_639337572000000000",
       "type": "indoor",
       "title": "14U Boettcher",
@@ -802,21 +787,6 @@
       "description": "17U Deubel (All Tunnels (Team))",
       "source": "AllBooked",
       "allBookedUid": "119526800_639342756000000000"
-    },
-    {
-      "id": "allbooked-119526805_639343548000000000",
-      "type": "indoor",
-      "title": "9U McAndrews",
-      "start": "2026-12-31T17:00:00-06:00",
-      "end": "2026-12-31T19:00:00-06:00",
-      "teamKey": "mcandrews9u",
-      "teamName": "9U McAndrews",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "9U McAndrews (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526805_639343548000000000"
     },
     {
       "id": "allbooked-119526815_639343620000000000",
