@@ -1,47 +1,17 @@
 {
-  "generatedAt": "2026-12-29T01:23:42.597Z",
+  "generatedAt": "2026-12-29T14:18:24.709Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 154,
+  "eventCount": 152,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 42,
+    "indoor": 40,
     "practice": 0
   },
   "events": [
-    {
-      "id": "allbooked-119526837_639314784000000000",
-      "type": "indoor",
-      "title": "11U Bozer",
-      "start": "2026-11-28T10:00:00-06:00",
-      "end": "2026-11-28T12:00:00-06:00",
-      "teamKey": "bozer11u",
-      "teamName": "11U Bozer",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "11U Bozer (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526837_639314784000000000"
-    },
-    {
-      "id": "allbooked-119526842_639314856000000000",
-      "type": "indoor",
-      "title": "8U Deubel",
-      "start": "2026-11-28T12:00:00-06:00",
-      "end": "2026-11-28T14:00:00-06:00",
-      "teamKey": "deubel8u",
-      "teamName": "8U Deubel",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "8U Deubel (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526842_639314856000000000"
-    },
     {
       "id": "allbooked-119526646_639315576000000000",
       "type": "indoor",
