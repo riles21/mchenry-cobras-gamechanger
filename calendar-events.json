@@ -1,47 +1,17 @@
 {
-  "generatedAt": "2026-12-30T04:21:39.763Z",
+  "generatedAt": "2026-12-30T13:28:17.687Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 152,
+  "eventCount": 150,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 40,
+    "indoor": 38,
     "practice": 0
   },
   "events": [
-    {
-      "id": "allbooked-119526646_639315576000000000",
-      "type": "indoor",
-      "title": "13U Baillargeon",
-      "start": "2026-11-29T08:00:00-06:00",
-      "end": "2026-11-29T10:00:00-06:00",
-      "teamKey": "baillargeon13u",
-      "teamName": "13U Baillargeon",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "13U Baillargeon (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526646_639315576000000000"
-    },
-    {
-      "id": "allbooked-119526656_639315648000000000",
-      "type": "indoor",
-      "title": "11U Lennon",
-      "start": "2026-11-29T10:00:00-06:00",
-      "end": "2026-11-29T12:00:00-06:00",
-      "teamKey": "lennon11u",
-      "teamName": "11U Lennon",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "11U Lennon (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526656_639315648000000000"
-    },
     {
       "id": "allbooked-119526775_639316764000000000",
       "type": "indoor",
