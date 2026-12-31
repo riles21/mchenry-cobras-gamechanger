@@ -1,32 +1,17 @@
 {
-  "generatedAt": "2026-12-31T04:32:28.699Z",
+  "generatedAt": "2026-12-31T13:43:37.439Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 150,
+  "eventCount": 149,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 38,
+    "indoor": 37,
     "practice": 0
   },
   "events": [
-    {
-      "id": "allbooked-119526775_639316764000000000",
-      "type": "indoor",
-      "title": "12U Meraz",
-      "start": "2026-11-30T17:00:00-06:00",
-      "end": "2026-11-30T19:00:00-06:00",
-      "teamKey": "meraz12u",
-      "teamName": "12U Meraz",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "12U Meraz (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526775_639316764000000000"
-    },
     {
       "id": "allbooked-119526787_639317628000000000",
       "type": "indoor",
