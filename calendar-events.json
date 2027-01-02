@@ -1,47 +1,17 @@
 {
-  "generatedAt": "2027-01-02T04:16:02.319Z",
+  "generatedAt": "2027-01-02T12:51:06.703Z",
   "cobrasSeason": "2026-27 Season",
   "activeGameChangerSeasons": [
     "Spring 2027"
   ],
-  "eventCount": 147,
+  "eventCount": 145,
   "eventCounts": {
     "gamechanger": 107,
     "organization": 5,
-    "indoor": 35,
+    "indoor": 33,
     "practice": 0
   },
   "events": [
-    {
-      "id": "allbooked-119526795_639318492000000000",
-      "type": "indoor",
-      "title": "16U Bivona",
-      "start": "2026-12-02T17:00:00-06:00",
-      "end": "2026-12-02T19:00:00-06:00",
-      "teamKey": "bivona16u",
-      "teamName": "16U Bivona",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "16U Bivona (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526795_639318492000000000"
-    },
-    {
-      "id": "allbooked-119526800_639318564000000000",
-      "type": "indoor",
-      "title": "17U Deubel",
-      "start": "2026-12-02T19:00:00-06:00",
-      "end": "2026-12-02T21:00:00-06:00",
-      "teamKey": "deubel17u",
-      "teamName": "17U Deubel",
-      "location": "McHenry Cobras Indoor Facility",
-      "space": "All Tunnels",
-      "category": "Indoor Facility",
-      "description": "17U Deubel (All Tunnels (Team))",
-      "source": "AllBooked",
-      "allBookedUid": "119526800_639318564000000000"
-    },
     {
       "id": "allbooked-119526805_639319356000000000",
       "type": "indoor",
